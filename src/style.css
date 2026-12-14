@@ -1,0 +1,5 @@
+@import 'tailwindcss' important;
+
+body {
+  font-family: 'Nunito Variable', sans-serif;
+}
